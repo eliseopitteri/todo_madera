@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elbio Pitteri - Todo Madera</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- HEADER GENERAL -->
+<header class="bg-gradient-to-r from-blue-600 to-purple-600 text-white py-16 text-center shadow-2xl">
+  <h1 class="text-5xl md:text-6xl font-extrabold tracking-wide drop-shadow-lg">Elbio Pitteri - Todo Madera</h1>
+  <p class="mt-4 text-2xl md:text-3xl font-light">Renová cada rincón de tu casa</p>
+</header>
+
+
+  <main class="max-w-6xl mx-auto p-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- PRODUCTO 1 -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:scale-105 transition duration-300 relative">
+  <!-- Galería -->
+  <div class="relative gallery1">
+    <img src="imagen/Piso_deck.jpg" alt="Pisos_deck" class="w-full h-40 object-cover transition-opacity duration-700 opacity-100">
+    <img src="imagen/piso_deck2.jpg" alt="Pisos_deck" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <img src="imagen/piso_deck3.jpg" alt="Pisos_deck" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+
+    <!-- Flechas -->
+    <button onclick="prevSlide(1)" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">‹</button>
+    <button onclick="nextSlide(1)" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">›</button>
+  </div>
+  <!-- Contenido -->
+  <div class="p-6">
+    <h2 class="text-2xl font-semibold mb-2">Pisos Deck Exterior</h2>
+    <hr>
+    <p class="text-gray-600">Pisos super elegantes apto para todo clima.</p>
+    <a href="https://wa.me/message/EO7YXATJDCVPO1" class="mt-4 inline-block bg-blue-600 text-white px-5 py-2 rounded-lg hover:bg-blue-700 transition">Pedir Presupuesto</a>
+  </div>
+</div>
+
+<!-- PRODUCTO 2 -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-2 transition duration-300 relative">
+  <div class="relative gallery2">
+    <img src="imagen/fogonero.jpg" class="w-full h-40 object-cover transition-opacity duration-700 opacity-100">
+    <img src="imagen/fogonero2.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <img src="imagen/fogonero3.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <button onclick="prevSlide(2)" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">‹</button>
+    <button onclick="nextSlide(2)" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">›</button>
+  </div>
+  <div class="p-6">
+    <h2 class="text-2xl font-semibold mb-2">Sillón Fogonero</h2>
+    <hr>
+    <p class="text-gray-600">Ideal para patios amplios.</p>
+    <a href="#" class="mt-4 inline-block bg-green-600 text-white px-5 py-2 rounded-lg hover:bg-green-700 transition">Pedir Presupuesto</a>
+  </div>
+</div>
+
+<!-- PRODUCTO 3 -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:rotate-1 transition duration-300 relative">
+  <div class="relative gallery3">
+    <img src="imagen/Muelita.jpg" class="w-full h-40 object-cover transition-opacity duration-700 opacity-100">
+    <img src="imagen/muelita2.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <img src="imagen/muelita3.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <button onclick="prevSlide(3)" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">‹</button>
+    <button onclick="nextSlide(3)" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">›</button>
+  </div>
+  <div class="p-6">
+    <h2 class="text-2xl font-semibold mb-2">Banquito Muelita</h2>
+    <hr>
+    <p class="text-gray-600">Para cualquier rincón de tu hogar</p>
+    <a href="#" class="mt-4 inline-block bg-purple-600 text-white px-5 py-2 rounded-lg hover:bg-purple-700 transition">Pedir Presupuesto</a>
+  </div>
+</div>
+
+<!-- PRODUCTO 4 -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:scale-105 hover:rotate-1 transition duration-300 relative">
+  <div class="relative gallery4">
+    <img src="imagen/reposeras.jpg" class="w-full h-40 object-cover transition-opacity duration-700 opacity-100">
+    <img src="imagen/reposeras2.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <img src="imagen/reposeras3.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <button onclick="prevSlide(4)" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">‹</button>
+    <button onclick="nextSlide(4)" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">›</button>
+  </div>
+  <div class="p-6">
+    <h2 class="text-2xl font-semibold mb-2">Reposeras</h2>
+    <hr>
+    <p class="text-gray-600">Súper resistentes a cualquier tipo de clima</p>
+    <a href="#" class="mt-4 inline-block bg-pink-600 text-white px-5 py-2 rounded-lg hover:bg-pink-700 transition">Pedir Presupuesto</a>
+  </div>
+</div>
+
+<!-- PRODUCTO 5 -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:-translate-y-3 transition duration-300 relative">
+  <div class="relative gallery5">
+    <img src="imagen/mesa_lapacho.jpg" class="w-full h-40 object-cover transition-opacity duration-700 opacity-100">
+    <img src="imagen/mesa_lapacho2.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <img src="imagen/mesa_lapacho3.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <button onclick="prevSlide(5)" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">‹</button>
+    <button onclick="nextSlide(5)" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">›</button>
+  </div>
+  <div class="p-6">
+    <h2 class="text-2xl font-semibold mb-2">Mesa de Lapacho</h2>
+    <hr>
+    <p class="text-gray-600">Fabricada con madera súper reforzada</p>
+    <a href="#" class="mt-4 inline-block bg-yellow-500 text-white px-5 py-2 rounded-lg hover:bg-yellow-600 transition">Pedir Presupuesto</a>
+  </div>
+</div>
+
+<!-- PRODUCTO 6 -->
+<div class="bg-white rounded-2xl shadow-lg overflow-hidden transform hover:scale-105 transition duration-300 relative">
+  <div class="relative gallery6">
+    <img src="imagen/tablas.jpg" class="w-full h-40 object-cover transition-opacity duration-700 opacity-100">
+    <img src="imagen/tablas2.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <img src="imagen/tablas3.jpg" class="w-full h-40 object-cover absolute top-0 left-0 transition-opacity duration-700 opacity-0">
+    <button onclick="prevSlide(6)" class="absolute top-1/2 left-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">‹</button>
+    <button onclick="nextSlide(6)" class="absolute top-1/2 right-2 -translate-y-1/2 bg-black/50 text-white px-2 py-1 rounded-full">›</button>
+  </div>
+  <div class="p-6">
+    <h2 class="text-2xl font-semibold mb-2">Tablas de Lapacho</h2>
+    <hr>
+    <p class="text-gray-600">Entrega inmediata</p>
+    <a href="#" class="mt-4 inline-block bg-red-600 text-white px-5 py-2 rounded-lg hover:bg-red-700 transition">Pedir Presupuesto</a>
+  </div>
+</div>
+
+<!-- SCRIPT GALERÍAS -->
+<script>
+  const galleries = {
+    1: { index: 0, slides: document.querySelectorAll('.gallery1 img') },
+    2: { index: 0, slides: document.querySelectorAll('.gallery2 img') },
+    3: { index: 0, slides: document.querySelectorAll('.gallery3 img') },
+    4: { index: 0, slides: document.querySelectorAll('.gallery4 img') },
+    5: { index: 0, slides: document.querySelectorAll('.gallery5 img') },
+    6: { index: 0, slides: document.querySelectorAll('.gallery6 img') },
+  };
+
+  function showSlide(product, index) {
+    galleries[product].slides.forEach((slide, i) => {
+      slide.style.opacity = (i === index) ? "1" : "0";
+    });
+  }
+
+  function nextSlide(product) {
+    galleries[product].index = (galleries[product].index + 1) % galleries[product].slides.length;
+    showSlide(product, galleries[product].index);
+  }
+
+  function prevSlide(product) {
+    galleries[product].index = (galleries[product].index - 1 + galleries[product].slides.length) % galleries[product].slides.length;
+    showSlide(product, galleries[product].index);
+  }
+
+  // autoplay para cada galería
+  setInterval(() => nextSlide(1), 5000);
+  setInterval(() => nextSlide(2), 5200);
+  setInterval(() => nextSlide(3), 5400);
+  setInterval(() => nextSlide(4), 5600);
+  setInterval(() => nextSlide(5), 5800);
+  setInterval(() => nextSlide(6), 6000);
+</script>
+
+
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-900 text-white text-center py-6 mt-10">
+    <p>© 2025 – Creado por [Eliseo Pitteri]. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
